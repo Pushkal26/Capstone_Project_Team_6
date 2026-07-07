@@ -13,9 +13,6 @@ Visualization, Dashboarding.
 **Deliverables:** Data Quality Report, EDA Report, 10+ Visualizations,
 Interactive Dashboard, Business Recommendations, Final Presentation.
 
-All deliverables are complete — see [Checklist.md](Checklist.md) for the
-phase-by-phase status and [Implementation_Plan.md](Implementation_Plan.md)
-for the full plan this project followed.
 
 ---
 
@@ -99,25 +96,20 @@ All commands run from the project root (this folder). Run in order — each
 script depends on the previous step's output:
 
 ```bash
-# Phase 1 — Data Quality Report
+# 1 — Data Quality Report
 python3 scripts/01_data_quality.py
 
-# Phase 2 — Data Cleaning (produces data/cleaned_delay_data.parquet)
+# 2 — Data Cleaning (produces data/cleaned_delay_data.parquet)
 python3 scripts/02_data_cleaning.py
 
-# Phase 3 — EDA (produces visuals/*.png and data/*_aggregates.csv)
+# 3 — EDA (produces visuals/*.png and data/*_aggregates.csv)
 python3 scripts/03_eda.py
 
-# Phase 4 — Statistical Analysis
+# 4 — Statistical Analysis
 python3 scripts/04_statistical_analysis.py
 
-# Phase 7 — Final Presentation (produces presentation/Airline_Delay_Final.pptx)
-python3 generate_presentation.py
 ```
 
-Reports (`reports/*.md`) and business recommendations were written from the
-output of these scripts and don't need to be regenerated unless the
-underlying data/analysis changes.
 
 ### Running the interactive dashboard
 
@@ -161,9 +153,3 @@ Full detail in `reports/EDA_Report.md`, `reports/Statistical_Analysis.md`,
 and `reports/Business_Recommendations.md`.
 
 ---
-
-## Project Status
-
-All 7 phases and all 6 deliverables are complete. See
-[Checklist.md](Checklist.md) for the itemized status — the only open item is
-a manual visual walkthrough of the Streamlit dashboard in-browser.
